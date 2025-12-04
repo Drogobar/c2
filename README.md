@@ -1,2 +1,2 @@
-# Cursored
-Project made by Cursor
+# c2
+Browser calculator made by Cursor
